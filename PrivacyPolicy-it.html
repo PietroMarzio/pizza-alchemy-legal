@@ -52,7 +52,7 @@
             <li><strong>Servizi di Geolocalizzazione:</strong> Il Fornitore del Servizio può utilizzare i dati di localizzazione per fornire funzionalità o contenuti personalizzati in base alla posizione.</li>
             <li><strong>Analisi e Miglioramenti:</strong> I dati di localizzazione aggregati possono aiutare il Fornitore del Servizio a comprendere i modelli di utilizzo e migliorare le prestazioni.</li>
             <li><strong>Servizi di Terze Parti:</strong> I dati di localizzazione possono essere condivisi con servizi di terze parti utilizzati per supportare le funzionalità dell'Applicazione, in conformità con la presente informativa sulla privacy e con la legge applicabile.</li>
-            <li><strong>Previsioni meteo e nome del luogo:</strong> quando si usa la funzione meteo, le coordinate approssimate del dispositivo (arrotondate a circa un chilometro) vengono inviate a Open-Meteo (open-meteo.com) per ottenere le previsioni. Il nome del luogo e il paese si ricavano dal servizio di geocodifica del sistema operativo (Google su Android, Apple su iOS). La posizione non viene inviata al Fornitore del Servizio né conservata su alcun server dell'Applicazione.</li>
+            <li><strong>Previsioni meteo e nome del luogo:</strong> quando si usa la funzione meteo, le coordinate approssimate del dispositivo (arrotondate a circa un chilometro) vengono inviate a Google, tramite la Weather API di Google Maps Platform, per ottenere le previsioni (fino alla versione 1.2 dell'Applicazione il servizio era Open-Meteo, open-meteo.com). Il nome del luogo e il paese si ricavano dal servizio di geocodifica del sistema operativo (Google su Android, Apple su iOS). La posizione non viene inviata al Fornitore del Servizio né conservata su alcun server dell'Applicazione.</li>
         </ul>
 
         <h2>Foto e file</h2>
@@ -62,6 +62,7 @@
         <h2>Acquisti in-app</h2>
         <p>Gli acquisti di Pizza Alchemy Basic e Full, e la prova gratuita, passano dall'App Store di Apple o da Google Play, che gestiscono il pagamento: il Fornitore del Servizio non riceve né conserva dati di pagamento. Per riconoscere gli acquisti e ripristinarli, l'Applicazione usa RevenueCat (RevenueCat, Inc., Stati Uniti), che riceve la cronologia degli acquisti associata a un codice anonimo generato sul dispositivo. L'Applicazione non ha account: questo codice non contiene nome, indirizzo email o altri dati che identifichino l'utente.</p>
         <p>Su Android, quando l'utente avvia la prova gratuita, l'Applicazione invia a RevenueCat un'impronta crittografica non reversibile dell'identificativo che Android assegna all'Applicazione su quel dispositivo, al solo scopo di impedire che la prova venga ripetuta sullo stesso telefono. L'identificativo non viene mai inviato in chiaro, non viene usato per pubblicità né per tracciamento, e per chi non avvia la prova non viene inviato niente.</p>
+        <p>Su iOS, per sapere se un acquisto nasce da una campagna di Apple Ads, l'Applicazione chiede ad Apple un codice di attribuzione (AdServices) e lo invia a RevenueCat. Il codice indica la campagna da cui è arrivata l'installazione, non la persona, e non serve a seguirla in app o siti di altre aziende.</p>
         <p>Il codice anonimo è visibile nelle Impostazioni dell'Applicazione ed è incluso nell'email di contatto, perché il Fornitore del Servizio possa verificare un acquisto su richiesta dell'utente.</p>
 
         <h2>I Tuoi Diritti</h2>
@@ -75,6 +76,7 @@
         <ul>
             <li><a href="https://www.google.com/policies/privacy/" target="_blank">Google Play Services</a></li>
             <li><a href="https://www.revenuecat.com/privacy/" target="_blank">RevenueCat</a></li>
+            <li><a href="https://policies.google.com/privacy" target="_blank">Google Maps Platform (Weather API)</a></li>
         </ul>
 
         <h2>Diritto di Opt-Out (Rifiuto)</h2>
@@ -96,7 +98,7 @@
         <p>Il Fornitore del Servizio si impegna a salvaguardare la riservatezza delle tue informazioni. Vengono fornite tutele fisiche, elettroniche e procedurali per proteggere e mantenere le informazioni elaborate.</p>
 
         <h2>Modifiche</h2>
-        <p>Il Fornitore del Servizio può aggiornare periodicamente la presente Informativa sulla Privacy. La presente informativa sulla privacy è efficace a partire dal 30-09-2026.</p>
+        <p>Il Fornitore del Servizio può aggiornare periodicamente la presente Informativa sulla Privacy. La presente informativa sulla privacy è efficace a partire dal 30-11-2026.</p>
 
         <h2>Contatti</h2>
         <p>Per qualsiasi domanda sulla privacy durante l'utilizzo dell'Applicazione o sulle nostre pratiche, si prega di contattare il Fornitore del Servizio via email all'indirizzo <a href="mailto:pizzaalchemy.app@gmail.com">pizzaalchemy.app@gmail.com</a>.</p>

@@ -52,7 +52,7 @@
             <li><strong>Geolocation Services:</strong> The Service Provider may use location data to provide location-based features or content.</li>
             <li><strong>Analytics and Improvements:</strong> Aggregated location data may help the Service Provider understand usage patterns and improve performance.</li>
             <li><strong>Third-Party Services:</strong> Location data may be shared with third-party services used to support Application functionality, subject to this privacy policy and applicable law.</li>
-            <li><strong>Weather forecasts and place name:</strong> when you use the weather feature, the device's approximate coordinates (rounded to about one kilometre) are sent to Open-Meteo (open-meteo.com) to obtain the forecast. The place name and country are obtained from the operating system's geocoding service (Google on Android, Apple on iOS). Your location is not sent to the Service Provider nor stored on any server of the Application.</li>
+            <li><strong>Weather forecasts and place name:</strong> when you use the weather feature, the device's approximate coordinates (rounded to about one kilometre) are sent to Google, through the Google Maps Platform Weather API, to obtain the forecast (up to version 1.2 of the Application the service was Open-Meteo, open-meteo.com). The place name and country are obtained from the operating system's geocoding service (Google on Android, Apple on iOS). Your location is not sent to the Service Provider nor stored on any server of the Application.</li>
         </ul>
 
         <h2>Photos and Files</h2>
@@ -62,6 +62,7 @@
         <h2>In-App Purchases</h2>
         <p>Purchases of Pizza Alchemy Basic and Full, and the free trial, go through Apple's App Store or Google Play, which handle the payment: the Service Provider does not receive or store any payment data. To recognise purchases and restore them, the Application uses RevenueCat (RevenueCat, Inc., United States), which receives the purchase history linked to an anonymous code generated on the device. The Application has no accounts: this code contains no name, email address or other data that identifies the user.</p>
         <p>On Android, when the user starts the free trial, the Application sends RevenueCat a one-way cryptographic fingerprint of the identifier that Android assigns to the Application on that device, for the sole purpose of preventing the trial from being repeated on the same phone. The identifier itself is never sent, it is not used for advertising or tracking, and nothing is sent for users who do not start the trial.</p>
+        <p>On iOS, to know whether a purchase comes from an Apple Ads campaign, the Application asks Apple for an attribution token (AdServices) and sends it to RevenueCat. The token identifies the campaign the installation came from, not the person, and is not used to follow them across other companies' apps or websites.</p>
         <p>The anonymous code is shown in the Application's Settings and is included in the contact email, so that the Service Provider can check a purchase at the user's request.</p>
 
         <h2>Your Rights</h2>
@@ -75,6 +76,7 @@
         <ul>
             <li><a href="https://www.google.com/policies/privacy/" target="_blank">Google Play Services</a></li>
             <li><a href="https://www.revenuecat.com/privacy/" target="_blank">RevenueCat</a></li>
+            <li><a href="https://policies.google.com/privacy" target="_blank">Google Maps Platform (Weather API)</a></li>
         </ul>
 
         <h2>Data Retention Policy</h2>
@@ -88,7 +90,7 @@
         <p>The Service Provider is concerned about safeguarding the confidentiality of your information. The Service Provider provides physical, electronic, and procedural safeguards to protect information processed and maintained.</p>
 
         <h2>Changes</h2>
-        <p>The Service Provider may update this Privacy Policy from time to time. This privacy policy is effective as of 2026-09-30.</p>
+        <p>The Service Provider may update this Privacy Policy from time to time. This privacy policy is effective as of 2026-11-30.</p>
 
         <h2>Contact Us</h2>
         <p>If you have any questions regarding privacy while using the Application, please contact the Service Provider via email at <a href="mailto:pizzaalchemy.app@gmail.com">pizzaalchemy.app@gmail.com</a>.</p>

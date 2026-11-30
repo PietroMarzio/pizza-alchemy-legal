@@ -80,7 +80,7 @@
         <li><strong>Services de géolocalisation :</strong> le Fournisseur du Service peut utiliser les données de localisation pour proposer des fonctionnalités ou des contenus liés à votre position.</li>
         <li><strong>Mesure d'audience et améliorations :</strong> les données de localisation agrégées peuvent aider le Fournisseur du Service à comprendre les usages et à améliorer les performances.</li>
         <li><strong>Services tiers :</strong> les données de localisation peuvent être communiquées à des services tiers utilisés pour assurer le fonctionnement de l'Application, dans le respect de la présente politique de confidentialité et de la loi applicable.</li>
-        <li><strong>Prévisions météo et nom du lieu :</strong> lorsque vous utilisez la fonction météo, les coordonnées approximatives de l'appareil (arrondies à environ un kilomètre) sont envoyées à Open-Meteo (open-meteo.com) pour obtenir les prévisions. Le nom du lieu et le pays sont obtenus via le service de géocodage du système d'exploitation (Google sur Android, Apple sur iOS). Votre position n'est ni envoyée au Fournisseur du Service ni conservée sur un serveur de l'Application.</li>
+        <li><strong>Prévisions météo et nom du lieu :</strong> lorsque vous utilisez la fonction météo, les coordonnées approximatives de l'appareil (arrondies à environ un kilomètre) sont envoyées à Google, via la Weather API de Google Maps Platform, pour obtenir les prévisions (jusqu'à la version 1.2 de l'Application, le service était Open-Meteo, open-meteo.com). Le nom du lieu et le pays sont obtenus via le service de géocodage du système d'exploitation (Google sur Android, Apple sur iOS). Votre position n'est ni envoyée au Fournisseur du Service ni conservée sur un serveur de l'Application.</li>
     </ul>
 
     <h2>Photos et fichiers</h2>
@@ -90,6 +90,7 @@
         <h2>Achats intégrés</h2>
         <p>Les achats de Pizza Alchemy Basic et Full, ainsi que l'essai gratuit, passent par l'App Store d'Apple ou par Google Play, qui gèrent le paiement : le Fournisseur du Service ne reçoit ni ne conserve aucune donnée de paiement. Pour reconnaître les achats et les restaurer, l'Application utilise RevenueCat (RevenueCat, Inc., États-Unis), qui reçoit l'historique des achats associé à un code anonyme généré sur l'appareil. L'Application n'a pas de comptes : ce code ne contient ni nom, ni adresse e-mail, ni aucune autre donnée permettant d'identifier l'utilisateur.</p>
         <p>Sur Android, lorsque l'utilisateur démarre l'essai gratuit, l'Application envoie à RevenueCat une empreinte cryptographique non réversible de l'identifiant qu'Android attribue à l'Application sur cet appareil, dans le seul but d'empêcher que l'essai soit répété sur le même téléphone. L'identifiant lui-même n'est jamais envoyé, il n'est utilisé ni pour la publicité ni pour le suivi, et rien n'est envoyé pour les utilisateurs qui ne démarrent pas l'essai.</p>
+        <p>Sur iOS, pour savoir si un achat provient d'une campagne Apple Ads, l'Application demande à Apple un jeton d'attribution (AdServices) et l'envoie à RevenueCat. Ce jeton indique la campagne dont provient l'installation, pas la personne, et ne sert pas à la suivre dans les applications ou sites d'autres entreprises.</p>
         <p>Le code anonyme est affiché dans les Réglages de l'Application et est inclus dans l'e-mail de contact, afin que le Fournisseur du Service puisse vérifier un achat à la demande de l'utilisateur.</p>
 
         <h2>Vos droits</h2>
@@ -115,6 +116,7 @@
     <ul>
         <li><a href="https://www.google.com/policies/privacy/" target="_blank" rel="noopener noreferrer">Google Play Services</a></li>
         <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat</a></li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Maps Platform (Weather API)</a></li>
     </ul>
     <p>Le Fournisseur du Service peut divulguer les informations que vous fournissez ainsi que celles collectées automatiquement :</p>
     <ul>
@@ -157,7 +159,7 @@
     <h2>Nous contacter</h2>
     <p>Pour toute question relative à la confidentialité lors de l'utilisation de l'Application, ou concernant nos pratiques, veuillez contacter le Fournisseur du Service par e-mail à l'adresse <a href="mailto:pizzaalchemy.app@gmail.com">pizzaalchemy.app@gmail.com</a>.</p>
 
-    <p class="footer-date">La présente politique de confidentialité entre en vigueur le 30-09-2026.</p>
+    <p class="footer-date">La présente politique de confidentialité entre en vigueur le 30-11-2026.</p>
 
 </body>
 </html>

@@ -80,7 +80,7 @@
         <li><strong>Standortdienste:</strong> Der Diensteanbieter kann Standortdaten verwenden, um Funktionen oder Inhalte anzubieten, die auf Ihren Standort abgestimmt sind.</li>
         <li><strong>Analytik und Verbesserungen:</strong> Aggregierte Standortdaten können dem Diensteanbieter helfen, Nutzungsmuster zu verstehen und die Leistung zu verbessern.</li>
         <li><strong>Dienste von Drittanbietern:</strong> Standortdaten können an Dienste von Drittanbietern weitergegeben werden, die das Funktionieren der Anwendung unterstützen, unter Einhaltung dieser Datenschutzerklärung und des geltenden Rechts.</li>
-        <li><strong>Wettervorhersage und Ortsname:</strong> Wenn Sie die Wetterfunktion nutzen, werden die ungefähren Koordinaten des Geräts (auf etwa einen Kilometer gerundet) an Open-Meteo (open-meteo.com) übermittelt, um die Vorhersage abzurufen. Ortsname und Land werden über den Geokodierungsdienst des Betriebssystems ermittelt (Google unter Android, Apple unter iOS). Ihr Standort wird weder an den Diensteanbieter übermittelt noch auf einem Server der Anwendung gespeichert.</li>
+        <li><strong>Wettervorhersage und Ortsname:</strong> Wenn Sie die Wetterfunktion nutzen, werden die ungefähren Koordinaten des Geräts (auf etwa einen Kilometer gerundet) über die Weather API der Google Maps Platform an Google übermittelt, um die Vorhersage abzurufen (bis Version 1.2 der Anwendung war der Dienst Open-Meteo, open-meteo.com). Ortsname und Land werden über den Geokodierungsdienst des Betriebssystems ermittelt (Google unter Android, Apple unter iOS). Ihr Standort wird weder an den Diensteanbieter übermittelt noch auf einem Server der Anwendung gespeichert.</li>
     </ul>
 
     <h2>Fotos und Dateien</h2>
@@ -90,6 +90,7 @@
         <h2>In-App-Käufe</h2>
         <p>Käufe von Pizza Alchemy Basic und Full sowie der kostenlose Test laufen über den App Store von Apple oder über Google Play, die die Zahlung abwickeln: Der Diensteanbieter erhält und speichert keine Zahlungsdaten. Um Käufe zu erkennen und wiederherzustellen, verwendet die Anwendung RevenueCat (RevenueCat, Inc., Vereinigte Staaten), das den Kaufverlauf erhält, verknüpft mit einem anonymen Code, der auf dem Gerät erzeugt wird. Die Anwendung hat keine Konten: Dieser Code enthält weder Namen noch E-Mail-Adresse noch andere Daten, die den Nutzer identifizieren.</p>
         <p>Unter Android sendet die Anwendung, wenn der Nutzer den kostenlosen Test startet, an RevenueCat einen nicht umkehrbaren kryptografischen Fingerabdruck der Kennung, die Android der Anwendung auf diesem Gerät zuweist, ausschließlich um zu verhindern, dass der Test auf demselben Telefon wiederholt wird. Die Kennung selbst wird nie gesendet, sie wird weder für Werbung noch für Tracking verwendet, und für Nutzer, die den Test nicht starten, wird nichts gesendet.</p>
+        <p>Unter iOS fragt die Anwendung, um zu erkennen, ob ein Kauf aus einer Apple-Ads-Kampagne stammt, bei Apple ein Attributionstoken (AdServices) ab und übermittelt es an RevenueCat. Das Token bezeichnet die Kampagne, aus der die Installation stammt, nicht die Person, und wird nicht verwendet, um sie in Apps oder auf Websites anderer Unternehmen zu verfolgen.</p>
         <p>Der anonyme Code wird in den Einstellungen der Anwendung angezeigt und in die Kontakt-E-Mail aufgenommen, damit der Diensteanbieter auf Wunsch des Nutzers einen Kauf überprüfen kann.</p>
 
         <h2>Ihre Rechte</h2>
@@ -115,6 +116,7 @@
     <ul>
         <li><a href="https://www.google.com/policies/privacy/" target="_blank" rel="noopener noreferrer">Google Play Services</a></li>
         <li><a href="https://www.revenuecat.com/privacy/" target="_blank" rel="noopener noreferrer">RevenueCat</a></li>
+        <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Maps Platform (Weather API)</a></li>
     </ul>
     <p>Der Diensteanbieter kann die von Ihnen bereitgestellten sowie die automatisch erhobenen Informationen offenlegen:</p>
     <ul>
@@ -157,7 +159,7 @@
     <h2>Kontakt</h2>
     <p>Bei Fragen zum Datenschutz während der Nutzung der Anwendung oder zu unseren Praktiken wenden Sie sich bitte per E-Mail an den Diensteanbieter unter <a href="mailto:pizzaalchemy.app@gmail.com">pizzaalchemy.app@gmail.com</a>.</p>
 
-    <p class="footer-date">Diese Datenschutzerklärung tritt am 30.09.2026 in Kraft.</p>
+    <p class="footer-date">Diese Datenschutzerklärung tritt am 30.11.2026 in Kraft.</p>
 
 </body>
 </html>
